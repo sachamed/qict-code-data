@@ -1,0 +1,22 @@
+{
+  "0": {
+    "lower": "1/100",
+    "upper": "31/100",
+    "inverse_lower": "100/31",
+    "inverse_upper": "100"
+  },
+  "1": {
+    "lower": "3/1000",
+    "upper": "13/10",
+    "inverse_lower": "10/13",
+    "inverse_upper": "1000/3",
+    "inverse_contrast_gap_lower": "1/4030"
+  },
+  "-1": {
+    "lower": "1/500",
+    "upper": "23/100",
+    "inverse_lower": "100/23",
+    "inverse_upper": "500",
+    "inverse_contrast_gap_lower": "1/713"
+  }
+}
