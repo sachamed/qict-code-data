@@ -1,0 +1,23 @@
+{
+  "scope": "synthetic finite positive measures and analytic isotropic weak-field geometry; not a fitted or physical C8/C10 spectrum",
+  "passed": 15,
+  "total": 15,
+  "random_cases": 1200,
+  "checks": {
+    "nonnegative_positive_correlator": true,
+    "effective_energy_monotone": true,
+    "effective_energy_edge_bound": true,
+    "effective_energy_log_bound": true,
+    "finite_time_upper_bracket": true,
+    "finite_time_lower_bracket": true,
+    "discrete_step_monotonic": true,
+    "discrete_step_lower_edge": true,
+    "invertible_source_basis": true,
+    "frame_positive_support_invariant": true,
+    "isotropic_metric_reconstruction": true,
+    "weak_field_optical_ppn": true,
+    "weak_field_deflection_integral": true,
+    "clock_scale_cancels": true,
+    "randomized_spectral_bounds_1200": true
+  }
+}
