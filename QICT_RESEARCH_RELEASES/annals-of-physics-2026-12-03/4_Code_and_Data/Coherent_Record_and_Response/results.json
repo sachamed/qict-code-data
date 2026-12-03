@@ -1,0 +1,26 @@
+{
+  "branch_probabilities": [
+    "1/8",
+    "1/8",
+    "1/8",
+    "1/8",
+    "1/8",
+    "1/8",
+    "1/8",
+    "1/8"
+  ],
+  "disturbance_eigenvalues": {
+    "-7/8": 1,
+    "1/8": 7
+  },
+  "eigenphase_first": 0,
+  "eigenphase_second": 1,
+  "minimum_projector_norm": 0.04069149835998713,
+  "minimum_ray_rotation_deg": 2.332095,
+  "occupation_only_success": "1/8",
+  "reduced_purity": "1/8",
+  "return_probability": "1/8",
+  "scope": "Eight balanced orthogonal native axial route outputs with a hypothetical perfect added record; two-state discrete response; conditional common-frame CKM target.",
+  "spin_resolved_success": "1/4",
+  "trace_distance": "7/8"
+}
