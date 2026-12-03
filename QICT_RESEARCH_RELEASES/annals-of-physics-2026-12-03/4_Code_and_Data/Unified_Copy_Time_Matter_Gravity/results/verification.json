@@ -1,0 +1,7 @@
+{
+  "structural_tests_passed": 4,
+  "physical_C8C10_masses_calculated": false,
+  "physical_gamma_R_calculated": false,
+  "identity": "G_N m_f^2/(hbar c)=epsilon_f^2/(8 pi gamma_R)",
+  "lapse_only_bending_fraction": 0.5
+}

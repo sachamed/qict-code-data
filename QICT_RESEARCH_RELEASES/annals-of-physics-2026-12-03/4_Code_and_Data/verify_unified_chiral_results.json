@@ -1,0 +1,15 @@
+{
+  "Ginsparg_Wilson_residual": 1.0987349384853183e-15,
+  "projector_idempotency": 3.7114164511843835e-16,
+  "Kato_intertwining": 1.2990011948798697e-16,
+  "mirror_bound_actual": 0.12313316833824979,
+  "mirror_bound_ceiling": 0.19553456070618358,
+  "finite_cover_lower_bound": 1.95,
+  "eight_moment_equality_residual": 1.1983210615419905e-15,
+  "supports_differ": true,
+  "mixed_SU3_anomaly": 0,
+  "mixed_SU2_anomaly": 0,
+  "gravitational_U1_anomaly": 0,
+  "cubic_U1_anomaly": 0,
+  "status": "PASS \u2014 synthetic and algebraic tests only"
+}
